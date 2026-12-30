@@ -31,8 +31,8 @@ El controlador integrado `pws` gestiona el estado en memoria durante la sesión:
 - `pws -activate` : Enciende el motor de `pws-down` en RAM.
 - `pws -disable`  : Apaga el motor y activa el prompt básico de emergencia.
 - `pws -minimal`  : Cambia el layout a una versión reducida (`Path`, `Git`) y recompila al instante.
-- `pws -full`     : Restaura el layout completo (`Time`, `Duration`, `Path`, `Git`).
-- `pws -update`   : Actualiza los módulos `snapshot` (`Software`, `Battery`).
+- `pws -full`     : Restaura el layout completo (`Time`, `Duration`, `Path`, `Git`, `Battery`).
+- `pws -update`   : Actualiza los módulos `snapshot` (`Software`).
 - `pws -theme <N>`: Cambia el tema de colores en vivo (ej. `pws -theme default`).
 - `pws -reload`   : Recarga `renderer.ps1` y los módulos sin reiniciar la terminal.
 - `pws -save`     : Persiste la configuración actual de memoria en `desk/config/settings.json`.
@@ -59,8 +59,8 @@ pws-down/
 │   ├── config/
 │   │   └── settings.json    # Fuente de verdad en frío (Layout, SnapshotLayout, Theme)
 │   └── modules/
-│       ├── sync/            # Módulos síncronos (time, duration, path, git)
-│       └── snapshot/        # Módulos snapshot (battery, software)
+│       ├── sync/            # Módulos síncronos (time, duration, path, git, battery)
+│       └── snapshot/        # Módulos snapshot (software)
 ├── build/                   # Productos formales
 ├── cronicas/                # Notas y experiencias sin procesar
 ├── README.md                # Presentación del proyecto

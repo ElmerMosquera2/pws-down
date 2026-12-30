@@ -19,7 +19,7 @@ Get-ChildItem (Join-Path $global:PwsRoot "modules\snapshot\*.ps1") -ErrorAction 
 
 # 3. Tabla Compartida en Memoria
 if (-not $global:PwsSnapshot) {
-    $global:PwsSnapshot = [PSCustomObject]@{ Battery = $null; Software = $null }
+    $global:PwsSnapshot = [PSCustomObject]@{ Software = $null }
 }
 
 # 4. COMPILADOR DEL PLAN DE EJECUCIÓN (Rápido, estático)
@@ -87,7 +87,7 @@ function pws {
     
     if ($full) { 
         $anyFlagSet = $true; $rebuildPlan = $true
-        $global:PwsConfig.Layout = @("Time", "Duration", "Path", "Git")
+        $global:PwsConfig.Layout = @("Time", "Duration", "Path", "Git", "Battery")
         Write-Host "✨ Modo completo en RAM activado." -ForegroundColor Yellow 
     }
     

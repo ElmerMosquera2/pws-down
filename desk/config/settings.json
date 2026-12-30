@@ -4,11 +4,11 @@
     "Time",
     "Duration",
     "Path",
-    "Git"
+    "Git",
+    "Battery"
   ],
   "SnapshotLayout": [
-    "Software",
-    "Battery"
+    "Software"
   ],
   "Symbols": {
     "indicator": "❯❯",
